@@ -2,12 +2,12 @@ package api.lalo.mava.conf;
 
 import api.lalo.mava.PojaGenerated;
 import org.springframework.test.context.DynamicPropertyRegistry;
-import org.testcontainers.postgresql.PostgreSQLContainer;
+import org.testcontainers.containers.PostgreSQLContainer;
 
 @PojaGenerated
 public class PostgresConf {
 
-  private final PostgreSQLContainer postgres = new PostgreSQLContainer("postgres:13.9");
+  private final PostgreSQLContainer<?> postgres = new PostgreSQLContainer<>("postgres:13.9");
 
   void start() {
     postgres.start();
